@@ -1,6 +1,8 @@
 # **Welcome to the DataRepAssigment2018 wiki!**
 ## **Description**
 This is  a Photo sharing app that allows you to login and create a post with a title, image url and description.
+
+**N.B: Please run with ng serve and node server.js because when the app is built and run through the server it creates problems**
 ## **How To Use**
 ### **1. Create and account or use Admin account username= admin password = admin**
 
